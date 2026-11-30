@@ -2,7 +2,7 @@
 <h3 align="center">Data Scientist · Applied AI · Generative AI & RAG</h3>
 
 <p align="center">
-  <a href="https://basilcm.github.io/MyPage/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://basilchackomathew.com/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
   <a href="https://x.com/basilchackomat2"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
   <img src="https://img.shields.io/badge/Bengaluru,_India-FF6F00?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
 </p>
@@ -71,6 +71,6 @@
 
 ### 📫 Reach me
 
-Open to conversations about **Applied AI, RAG and LLM engineering roles** — say hi on [X](https://x.com/basilchackomat2) or through my [portfolio](https://basilcm.github.io/MyPage/).
+Open to conversations about **Applied AI, RAG and LLM engineering roles** — say hi on [X](https://x.com/basilchackomat2) or through my [portfolio](https://basilchackomathew.com/).
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=BasilcM&color=0e75b6&style=flat-square" alt="Profile views"/></p>
